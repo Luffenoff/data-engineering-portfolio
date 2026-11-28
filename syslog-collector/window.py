@@ -33,6 +33,18 @@ SELECT source, received_at, message FROM(
 """
 
 
+q4 = """
+SELECT id, source,
+        ROUND((julianday(received_at)) -
+                julianday(LAG(received_at) OVER (PARTITION BY source ORDER BY id))) * 86400, 3
+        AS gap_sec
+FROM logs
+WHERE source = 'api_server'
+LIMIT 10
+"""
+
+
+
 for name, q in [("running", q1), ("lag", q2), ("last per source", q3)]:
     print(f"--- {name}")
     for row in conn.execute(q):
