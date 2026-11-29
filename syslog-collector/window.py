@@ -32,6 +32,7 @@ SELECT source, received_at, message FROM(
 ) WHERE rn = 1
 """
 
+# Запись на проверку задержки полученных данных
 
 q4 = """
 SELECT id, source,
