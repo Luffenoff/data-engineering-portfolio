@@ -114,10 +114,10 @@ uvicorn fastapi_server:app --host 127.0.0.1 --port 8001 --reload
 ```
 
 ## Roadmap
-- [ ] Kafka (producer/consumer, топики)
-- [ ] Cloud: AWS S3 + Glue или Yandex Cloud
-- [ ] Data Lakehouse: Delta Lake / Iceberg
-- [ ] Scala (основы для Spark)
+-  Kafka (producer/consumer, топики)
+-  Cloud: AWS S3 + Glue или Yandex Cloud
+-  Data Lakehouse: Delta Lake / Iceberg
+-  Scala (основы для Spark)
 
 
 ## Базовый event-driven паттерн
