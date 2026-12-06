@@ -8,7 +8,7 @@
 ## Стек
 
 | Слой | Технологии |
-|---|---|/
+|---|---|
 | Orchestration | Apache Airflow 2.10.4 (Docker) |
 | Databases | PostgreSQL 16, ClickHouse (OLAP) |
 | Transformation | dbt (staging, marts, incremental) |
