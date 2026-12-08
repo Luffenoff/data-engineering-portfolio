@@ -5,7 +5,7 @@ WITH daily AS (
         SUM(fare_amount) AS revenue
     FROM trips
     GROUP BY vendor_id, pickup_datetime::date
-)
+);
 SELECT
     vendor_id,
     day,
