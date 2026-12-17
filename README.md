@@ -30,7 +30,7 @@
 - staging layer: `source()` → `stg_trips`
 - marts layer: `ref()` → `vendor_stats`
 - dbt tests поймали реальную опечатку в названии колонки
-- dbt docs + lineage graph
+- dbt docs + lineage graph;
 
 ### v0.8 — Airflow + dbt интеграция
 - `dbt run` и `dbt test` через `BashOperator` внутри DAG
