@@ -20,3 +20,15 @@ conn.commit()
 print("ok")
 
 
+def run(title, sql):
+    print("\n" + title)
+    for row in conn.execute(sql):
+        print(" ", row)
+
+run("1. подозрительные суммы", """
+    SELECT id, customer_id, amount
+    FROM orders
+    WHERE amount =<0      -- плохие значения: меньше или равно нулю
+       OR amount IS NULL      -- пустая сумма (NULL)
+       OR amount > 10000  -- слишком большая, выбери порог
+""")
