@@ -28,7 +28,9 @@ def run(title, sql):
 run("1. подозрительные суммы", """
     SELECT id, customer_id, amount
     FROM orders
-    WHERE amount =<0      -- плохие значения: меньше или равно нулю
-       OR amount IS NULL      -- пустая сумма (NULL)
-       OR amount > 10000  -- слишком большая, выбери порог
+    WHERE amount =<0
+       OR amount IS NULL
+       OR amount > 10000
 """)
+
+
