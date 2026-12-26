@@ -32,5 +32,3 @@ run("1. подозрительные суммы", """
        OR amount IS NULL
        OR amount > 10000
 """)
-
-
