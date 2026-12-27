@@ -4,9 +4,10 @@ from sqlalchemy import create_engine
 
 df = pd.read_parquet('yellow_tripdata_2023-12.parquet', engine='pyarrow')
 
-print(df.shape)      # строк/колонок
-print(df.dtypes)     # типы данных
-print(df.head())     # первые строки
+print(df.shape)      
+
+print(df.dtypes)    
+print(df.head())  
 
 engine = create_engine('postgresql://practice:practice@localhost:5432/de_practice')
 
