@@ -84,3 +84,4 @@ async def main():
 
 
 asyncio.run(main())
+print("Syslog collector остановлен")
